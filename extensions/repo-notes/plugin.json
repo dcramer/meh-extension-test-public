@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "repo-notes",
+  "description": "Shows which version of the test repository is installed",
+  "extensions": {
+    "tools.meh": {
+      "api": 18,
+      "name": "Repo notes",
+      "icon": "rocket",
+      "panel": { "name": "Repo notes", "icon": "rocket" }
+    }
+  }
+}
